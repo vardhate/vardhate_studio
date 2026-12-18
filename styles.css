@@ -1381,6 +1381,36 @@ button {
   margin: 12px 0 16px;
 }
 
+/* 30-Second Final Preview Video Box */
+.promo-video-box {
+  max-width: 820px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.promo-video-box__head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  margin: 0 0 18px;
+}
+
+.promo-video-frame {
+  padding: 2px;
+  border-radius: 20px;
+  background: var(--grad-neon);
+  background-size: 200% 200%;
+  animation: gradientFlow 6s ease infinite;
+  box-shadow: 0 0 36px rgba(0, 240, 255, 0.2), 0 0 32px rgba(236, 72, 153, 0.16);
+}
+
+.promo-video-frame video {
+  display: block;
+  width: 100%;
+  border-radius: 18px;
+  background: #05060c;
+  aspect-ratio: 16 / 9;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .orb,
   .poster-frame,
