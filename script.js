@@ -1,6 +1,6 @@
 (() => {
-  // Replace with your live Razorpay Payment Page URL
-  const PAYMENT_URL = "";
+  // Live Razorpay Payment Page URL
+  const PAYMENT_URL = "https://rzp.io/rzp/mb1wW6n";
 
   // 1. Synced Countdown Timer
   const STORAGE_KEY = "vardhate_offer_deadline";
@@ -118,6 +118,7 @@
 
     if (PAYMENT_URL) {
       const url = new URL(PAYMENT_URL);
+      url.searchParams.set("full_name", name);
       url.searchParams.set("name", name);
       url.searchParams.set("email", email);
       url.searchParams.set("phone", phone);
